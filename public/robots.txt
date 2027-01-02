@@ -11,6 +11,7 @@ User-agent: AddrevenueBot
 User-agent: AddSearchBot
 User-agent: AddThis
 User-agent: adidxbot
+User-agent: ADMTC-Audit-Crawler
 User-agent: AdSensorBot
 User-agent: Advailo Kuma
 User-agent: AdvallyBot
@@ -33,6 +34,7 @@ User-agent: Applebot-Extended
 User-agent: ArrowMonitor
 User-agent: atlassian-bot
 User-agent: Attracta
+User-agent: AudEstoBot
 User-agent: Audisto Crawler
 User-agent: AutomatonHeadlessChrome
 User-agent: Awario
@@ -53,43 +55,17 @@ User-agent: BlogVault/
 User-agent: BoltAudit/1.0*
 User-agent: BorderxBot
 User-agent: botify
-User-agent: BrightEdge Crawler
-User-agent: BrynsonComplianceBot
-User-agent: BugsNag
-User-agent: BuiltWith
-User-agent: bytereportBot/
 User-agent: Bytespider
-User-agent: Caliperbot/1.0
-User-agent: Catchpoint
 User-agent: CCBot
-User-agent: channable/importer
-User-agent: ChargeBee
 User-agent: ChatGLM-Spider
-User-agent: check-host.cc
-User-agent: Checkly
-User-agent: CheckView
-User-agent: ChuzeSEOBot
-User-agent: CitibotSiteCrawler
 User-agent: ClaudeBot
-User-agent: Clickagy Intelligence Bot v2
-User-agent: Cloudflare Custom Hostname Verification
-User-agent: Cloudflare-Healthchecks
-User-agent: CloudFlare-Prefetch
-User-agent: Cloudflare-Purge/
-User-agent: CloudflareBrowserRenderingCrawler/1.0
-User-agent: CloudflareDiagnostics
-User-agent: CloudflareRobotsAPI
 User-agent: CloudVertexBot
 User-agent: cohere-training-data-crawler
 User-agent: CohereBot
-User-agent: Collapsify/
 User-agent: contxbot
 User-agent: Cotoyogi
-User-agent: curly-
-User-agent: CustomerSLO Prober
 User-agent: Datenbank Crawler
 User-agent: DeepSeekBot
-User-agent: Digicert DCV
 User-agent: Doubaobot
 User-agent: ElevenlabsCrawler
 User-agent: ERNIEBot
@@ -113,13 +89,13 @@ User-agent: laion-huggingface-processor
 User-agent: LCC
 User-agent: meta-externalagent
 User-agent: micro-crawl
+User-agent: MirendilBot
 User-agent: MistralAI-Training
 User-agent: MistralBot
 User-agent: monitoring360
 User-agent: Monsidobot
 User-agent: MoonshotBot
 User-agent: MoonSpider
-User-agent: Mozilla/5.0 (compatible; Cloudflare-AgentReadiness/1.0)
 User-agent: netEstate Imprint Crawler
 User-agent: omgili
 User-agent: PanguBot
